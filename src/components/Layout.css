@@ -1,0 +1,30 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.footer {
+  background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--pastel-peach) 100%);
+  padding: 24px;
+  text-align: center;
+  color: var(--text-h);
+  font-weight: 500;
+  box-shadow: var(--shadow);
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 24px 16px;
+  }
+}
