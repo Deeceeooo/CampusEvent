@@ -94,6 +94,10 @@ export default function EventDetails() {
             </span>
             <button className="register-btn">Register Now</button>
           </div>
+          
+          <div className="event-id-badge">
+            Event ID: {event.id}
+          </div>
           <h1 className="event-details-title">{event.title}</h1>
         </div>
 
